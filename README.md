@@ -34,9 +34,9 @@ Automate your Goblin Meme journey effortlessly — mine, open boxes, and manage 
 1. **Clone this repository:**
 
 ```bash
-git clone https://github.com/DalleDai/Goblin-Meme-Automation-Bot.git
+git clone https://github.com/DalleDaiHQ/Goblin-Meme-Automation-Bot.git
 cd Goblin-Meme-Automation-Bot
-````
+```
 
 2. **Install required packages:**
 
@@ -87,7 +87,7 @@ python3 bot.py
 ---
 ## Happy Farming! 🚀🌾
 
-*Brought to you by [CryptoDai3](https://t.me/cryptodai3) X [YetiDAO](https://t.me/YetiDAO)*
+*Brought to you by [DalleDai](https://t.me/dalle_dai) X [YetiDAO](https://t.me/YetiDAO)*
 
 ---
 
